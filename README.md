@@ -1,61 +1,81 @@
+# Datheon – Machine Learning & Data Science Internship
 
-# Iris Flower Classification
+This repository contains the projects completed during my Machine Learning & Data Science Internship at Datheon.
 
-## Project Overview
-This project focuses on Multi-Class Classification using the Iris Dataset.
+## Projects
 
-The objective is to predict the species of an Iris flower based on its sepal and petal measurements.
-
-## Dataset
+### Task 1: Iris Classification
 - Dataset: Iris Dataset
-- Total Records: 150
-- Features: 4
-- Target Classes:
-  - Iris-setosa
-  - Iris-versicolor
-  - Iris-virginica
+- Algorithms: Logistic Regression and Decision Tree
+- Evaluated model performance using accuracy, precision, recall and F1-score.
+- Visualized results using confusion matrices.
 
-## Technologies & Libraries
+### Task 2: Housing Price Prediction
+- Dataset: California Housing Dataset
+- Algorithms: Linear Regression (OLS), Ridge Regression and Lasso Regression.
+- Performed data preprocessing and feature engineering.
+- Used GridSearchCV for hyperparameter tuning.
+- Evaluated models using RMSE, MAE and R².
+
+### Task 3: Customer Churn Prediction
+- Dataset: Telco Customer Churn Dataset
+- Algorithms: Random Forest and XGBoost.
+- Performed data cleaning and preprocessing.
+- Addressed class imbalance.
+- Evaluated models using cross-validation, ROC-AUC and confusion matrix.
+- Visualized feature importance.
+
+### Task 4: NLP Sentiment Classification
+- Dataset: Customer Review Dataset
+- Performed text preprocessing, stopword removal and lemmatization.
+- Used TF-IDF for text feature extraction.
+- Algorithms: Multinomial Naive Bayes and Logistic Regression.
+- Created a custom sentiment prediction function.
+
+## Technologies Used
+
 - Python
-- NumPy
 - Pandas
+- NumPy
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Jupyter Notebook
+- NLTK
+- XGBoost
+- Imbalanced-learn
+- Jupyter Notebook / Google Colab
 
-## Machine Learning Algorithms
-1. Logistic Regression
-2. Decision Tree Classifier
+## Repository Structure
 
-## Project Workflow
-1. Data Loading
-2. Data Exploration and Analysis
-3. Data Visualization
-4. Train-Test Split
-5. Feature Scaling
-6. Model Training
-7. Model Evaluation
-8. Confusion Matrix
-9. Model Comparison
+```text
+Datheon_Machine_Learning_Data_Science_Internship/
+│
+├── Task_1_Iris_Classification/
+│   ├── Iris_Classification.ipynb
+│   ├── iris_classification.py
+│   └── iris.csv
+│
+├── Task_2_Housing_Price_Prediction/
+│   ├── Housing_Price_Prediction.ipynb
+│   └── housing.csv
+│
+├── Task_3_Customer_Churn/
+│   ├── Customer_Churn_Prediction.ipynb
+│   └── telecom_customer_churn.csv
+│
+├── Task_4_NLP_Sentiment_Classification/
+│   ├── NLP_Sentiment_Classification.ipynb
+│   └── sentiment_reviews.csv
+│
+└── README.md
+```
 
-## Evaluation Metrics
-- Accuracy
-- Precision
-- Recall
-- F1-Score
-- Confusion Matrix
+## Note
 
-## Results
-Both classification models were trained and evaluated.
+The Task 4 sentiment dataset contains only 10 reviews. Its model results are intended for demonstration and should not be considered reliable real-world performance.
 
-Logistic Regression achieved the best accuracy among the two models in this experiment.
+## Internship
 
-## Project Files
-- `iris.csv` - Dataset
-- `Iris_Classification.ipynb` - Complete Jupyter Notebook
+**Organization:** Datheon  
+**Domain:** Machine Learning & Data Science
 
-## Author
-Pushpendra Kumar
-
-Machine Learning & Data Science Internship
